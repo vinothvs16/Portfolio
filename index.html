@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+*, *::before, *::after {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color:white;
+}
+
+h1,h3 {
+  font-size: 20px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+p {
+  font-size: 18px;
+}
+
+.flex-container {
+  display: flex;
+  font-size: 30px;
+  text-align: center;
+  margin-left: 30%;
+  background-color:black;
+}
+
+.flex-item-left {
+  background-color: #f1f1f1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 30%;
+  
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+	
+}
+
+ul{
+display: flex; /* Makes list items arrange horizontally */
+  list-style: none;
+}
+li{
+background-color:#00cc00;
+color:white;
+border-radius:5px;
+padding:5px;
+margin-right: 15px;
+font-size:14px;
+}
+.flex-item-right {
+  background-color: dodgerblue;
+  flex: 1;
+  padding: 20px;
+  background-color: #f0f0f0;
+}
+@media (max-width: 800px) {
+  .flex-container {
+     flex-direction: column;
+    margin-left: 0%;
+  }
+  .flex-item-left {
+     position: relative;
+    width: 100% !important;
+    height: auto;
+  }
+
+  .flex-item-right {
+    width: 100%; !important/* Ensure full width as well */
+  }
+}
+</style>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinoth V S's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body style="background-color:black;padding:0px;margin:0px">
+<div class="flex-container">
+<div style="width:30%;background-color:black" class="flex-item-left">
+  <header>
+    <h1 style="color:white">Welcome to My Portfolio</h1>
+  </header>
+
+  <section>
+    <img style="border-radius: 50%;" src="images/profile-pic.jpg" alt="A sample image" />
+	<h2 style="color:white">Contact: +91 9790523201 , Email ID: vinothvs@hotmail.com</h2>
+  </section>
+  </div>
+  <div style="width:70%;background-color:black" class="flex-item-right">
+  <section style="background-image: linear-gradient(#000066, #000000);border-radius:15px">
+  <h1 style="color:white">Hi there, I am</h1>
+  <h2 style="color:white">Vinoth V S</h2>
+  <h3 style="color:white">Specialized in Java, Springboot, Javascript, React Js, Node.js</h3>
+  <h3 style="color:white">12+ years of experience in software development</h3>
+  </section>
+  <section style="text-align:left">
+  <h3 style="color:#6666ff;text-decoration: underline;">
+  //About Me
+  </h3>
+  <h2 style="color:#0073e6;">
+  Who I AM
+  </h2>
+  <h2>
+  I'm a full stack developer who builds clean, modular, and high-performance web applications. I specialize in React JS for responsive user interfaces, Springboot for scalable backend services, and Orcale, Mysql and MongoDB for optimized database design.
+
+I believe in delivering software that feels fast, looks great, and works flawlessly.
+  </h2>
+  </section>
+  <section style="display:flex;flex-direction:row;background-image: linear-gradient(#000066, #000000);border-radius:15px">
+  <table style="text-align:left;width:50%">
+  <thead><tr><td colspan="2"><p>Front end technologies</p></td></tr></thead>
+  <tbody>
+  <tr><td><p>Javascript</p></td><td><p>React js</p></td></tr>
+  <tr><td><p>Typescript</p></td><td><p>Redux</p></td></tr>
+  </tbody>
+  </table>
+  
+  <table style="text-align:left;width:50%">
+  <thead><tr><td colspan="2"><p>Back end technologies</p></td></tr></thead>
+  <tbody>
+  <tr><td><p>Java</p></p></td><td><p>Springboot</p></td></tr>
+  <tr><td><p>Mysql</p></p></td><td><p>MongoDB</p></td></tr>
+  </tbody>
+  </table>
+  </section>
+  <section style="text-align:left">
+  <h1 style="text-align:left;color:#6666ff;text-decoration: underline">//Projects</h1>
+  <section style="border-bottom:2px solid blue">
+  <h1>Automated Management of Production (AMP)</h1>
+  <div><p>Citi Banamex is a sister company of CITI group, which focuses its business in Mexico. AMP is a home grown application which is used to automate the manual processes done by tier 3 support teams. The manual works include monitoring the state of the servers (whether the servers are up or down). It also provides graphical representation of the states of the servers.</p></div>
+  <ul><li>Java</li><li>Springboot</li><li>Javascript</li><li>React js</li><li>MongoDB</li></ul>
+  </section>
+  
+  <section style="border-bottom:2px solid blue">
+  <h1>Long Term Care (LTC)</h1>
+  <div><p>Northwesternmutual is an insurance firm offering life insurance and health insurance. Long Term Care (LTC) is product of NM which offers life insurance to elderly persons.</p></div>
+  <ul><li>Java</li><li>Springboot</li><li>Javascript</li><li>Spring MVC</li><li>JSP</li><li>Hibernate</li><li>Mysql</li></ul>
+  </section>
+  
+  <section style="border-bottom:2px solid blue">
+  <h1>Application Service Provider (GST Compliance Solution)</h1>
+  <div><p>Application Service Provider is a web app providing enhanced features to manage GST. It acts as an interface between user and GSTN portal where GST information of whole India is managed. GSTN natively provides a web portal through which users can manage their GST, but with some bandwidth limitations. These limitations are resolved by ASP.</p></div>
+  <ul><li>Java</li><li>Springboot</li><li>Javascript</li><li>Spring MVC</li><li>Angular</li><li>Hibernate</li><li>JPA</li><li>Mysql</li></ul>
+  </section>
+  
+  <section style="border-bottom:2px solid blue">
+  <h1>SuspenseHub</h1>
+  <div><p>Suspensehub is a web application enabling the users to search and correct the transactions (suspense transactions) having incorrect policy details. This application automates the process of finding such transactions, applying corrections and moving them back to usual payment flow or making refund to customers.
+This app also provides additional functionalities Rules and Disbursements.
+Rule is subsystem of the suspensehub which enables the user to apply the predefined correction rules on suspense transactions.
+Disbursement subsystem automates the manual process of initiating refund to the customers.
+</p></div>
+  <ul><li>Java</li><li>JSF</li><li>Javascript</li><li>Spring MVC</li><li>JQuery</li><li>Hibernate</li><li>JPA</li><li>Mysql</li><li>Spring webflow</li></ul>
+  </section>
+  
+  <section style="border-bottom:2px solid blue">
+  <h1>APPS(Assignee Payroll Processing System)</h1>
+  <div><p>CMC recruits contract assignee for specific job requirements for a limited time  period of 6 months to maximum 3 years. These contractual employees’  payroll processing has to be managed and their  personal informationhas to be maintained. Thus,a web based enterprise system was developed in house.</p></div>
+  <ul><li>Java</li><li>JSP</li><li>Javascript</li><li>Spring MVC</li><li>Hibernate</li><li>JPA</li><li>Oracle</li></ul>
+  </section>
+  
+  </section>
+  </div>
+</div>
+</body>
+</html>
